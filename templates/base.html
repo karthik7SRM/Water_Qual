@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>{% block title %}AquaIntelligence{% endblock %}</title>
+    <title>{% block title %}AquaNatura{% endblock %}</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +34,7 @@
             </div>
 
             <div class="brand-text">
-                <h2>Aqua<span>Intelligence</span></h2>
+                <h2>Aqua<span>Natura</span></h2>
                 <p>WATER ANALYTICS PLATFORM</p>
             </div>
 
@@ -52,13 +52,6 @@
                    class="nav-item {% if request.endpoint == 'dashboard' %}active{% endif %}">
                     <i class="fa-solid fa-border-all"></i>
                     <span>Overview</span>
-                </a>
-
-                <a href="{{ url_for('monitoring') }}"
-                   class="nav-item {% if request.endpoint == 'monitoring' %}active{% endif %}">
-                    <i class="fa-solid fa-wave-square"></i>
-                    <span>Live Monitoring</span>
-                    <span class="nav-live"></span>
                 </a>
 
                 <a href="{{ url_for('analysis') }}"
@@ -152,7 +145,7 @@
 
                 <div>
                     <div class="breadcrumb">
-                        PROJECT <span>/</span> AQUAINTELLIGENCE
+                        PROJECT <span>/</span> AQUANATURA
                     </div>
 
                     <p class="topbar-subtitle">
@@ -189,7 +182,7 @@
         </section>
 
         <footer class="footer">
-            <span>AQUAINTELLIGENCE © 2026</span>
+            <span>AQUANATURA © 2026</span>
             <span>SMART WATER ANALYTICS PLATFORM</span>
         </footer>
 
