@@ -68,6 +68,29 @@
             <small>°C</small>
         </div>
     </div>
+    <!-- SAMPLE TREND GRAPH -->
+<div class="panel graph-panel">
+
+    <div class="panel-heading">
+        <div>
+            <span class="section-eyebrow">VISUAL INTELLIGENCE</span>
+            <h2>Water Quality Trends</h2>
+            <p>Track parameter variations across historical samples.</p>
+        </div>
+    </div>
+
+    <div class="graph-selector">
+        <button class="graph-btn active" data-chart="ph">pH</button>
+        <button class="graph-btn" data-chart="tds">TDS</button>
+        <button class="graph-btn" data-chart="turbidity">Turbidity</button>
+        <button class="graph-btn" data-chart="temperature">Temperature</button>
+    </div>
+
+    <div class="chart-container">
+        <canvas id="waterQualityChart"></canvas>
+    </div>
+
+</div>
 
     <div class="panel parameter-panel">
         <div class="panel-heading">
@@ -99,6 +122,13 @@
     {% endif %}
 
 </div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script id="sample-data" type="application/json">
+    {{ samples | tojson }}
+</script>
+
+<script src="{{ url_for('static', filename='js/analysis.js') }}"></script>
 
 {% if samples %}
 <script id="sample-data" type="application/json">
